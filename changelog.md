@@ -2,7 +2,25 @@
 # Change Log for krail-config-api
 
 
-# [0.10.3.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-01-08)
+# [0.10.4.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-01-10)
+
+## Summary
+
+- Update to krail-service-api:0.13.0.0.  Gradle wrapper to 4.4.1
+
+
+## Issues closed
+   None
+
+## Detail
+
+Update to krail-service-api:0.13.0.0.  Gradle wrapper to 4.4.1
+
+
+---
+---
+
+# [0.10.3.0](https://github.com/davidsowerby/krail-config-api/tree/0.10.3.0) (2018-01-08)
 
 ## Summary
 
