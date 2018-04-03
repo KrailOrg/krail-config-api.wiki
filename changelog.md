@@ -2,7 +2,47 @@
 # Change Log for krail-config-api
 
 
-# [0.10.4.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-01-10)
+# [0.10.5.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-04-03)
+
+## Summary
+
+- Corrected version
+- Merge branch 'master' into develop
+- ApplicationConfiguration and PathLocator made Serializable.  Kotlin, KayTee and Gradle updated
+- ApplicationConfiguration made Serializable
+
+
+## Issues closed
+   None
+
+## Detail
+
+Corrected version
+
+
+---
+
+Merge branch 'master' into develop
+
+# Conflicts:
+#	build.gradle
+#	gradle/wrapper/gradle-wrapper.properties
+
+
+---
+
+ApplicationConfiguration and PathLocator made Serializable.  Kotlin, KayTee and Gradle updated
+
+
+---
+
+ApplicationConfiguration made Serializable
+
+
+---
+---
+
+# [0.10.4.0](https://github.com/davidsowerby/krail-config-api/tree/0.10.4.0) (2018-01-10)
 
 ## Summary
 
