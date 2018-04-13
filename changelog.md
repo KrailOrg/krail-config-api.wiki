@@ -2,7 +2,25 @@
 # Change Log for krail-config-api
 
 
-# [0.10.5.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-04-03)
+# [0.10.6.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-04-13)
+
+## Summary
+
+- Updated to simpler Service API
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated to simpler Service API
+
+
+---
+---
+
+# [0.10.5.0](https://github.com/davidsowerby/krail-config-api/tree/0.10.5.0) (2018-04-03)
 
 ## Summary
 
