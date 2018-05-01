@@ -2,7 +2,29 @@
 # Change Log for krail-config-api
 
 
-# [0.10.7.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-04-17)
+# [0.11.0.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-05-01)
+
+## Summary
+
+- InheritingConfiguration made Serializable
+
+
+## Issues closed
+   None
+
+## Detail
+
+InheritingConfiguration made Serializable
+
+Changing required inheriting from CombinedConfiguration instead of CompositeConfiguration
+Tests moved to Spek
+See [3](https://github.com/KrailOrg/krail-config-api/issues/3) for issue raised on getSection()
+
+
+---
+---
+
+# [0.10.7.0](https://github.com/davidsowerby/krail-config-api/tree/0.10.7.0) (2018-04-17)
 
 ## Summary
 
