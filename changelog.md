@@ -2,7 +2,25 @@
 # Change Log for krail-config-api
 
 
-# [0.11.0.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-05-01)
+# [0.11.1.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-05-01)
+
+## Summary
+
+- InheritingConfiguration addConfiguration signature changed to match inherited
+
+
+## Issues closed
+   None
+
+## Detail
+
+InheritingConfiguration addConfiguration signature changed to match inherited
+
+
+---
+---
+
+# [0.11.0.0](https://github.com/davidsowerby/krail-config-api/tree/0.11.0.0) (2018-05-01)
 
 ## Summary
 
@@ -192,35 +210,6 @@ PathLocator added
 
 Enable change log
 
-
----
----
-
-# [0.9.0.1.1a175d3](https://github.com/davidsowerby/krail-config-api/tree/0.9.0.1.1a175d3) (2017-08-19)
-
-## Summary
-
-- Updated q3c-testUtil to fix incorrect lookup of test config files
-- Initial extract from Krail core
-- Initial commit
-
-
-## Issues closed
-   None
-
-## Detail
-
-Updated q3c-testUtil to fix incorrect lookup of test config files
-
-
----
-
-Initial extract from Krail core
-
-
----
-
-Initial commit
 
 ---
 ---
