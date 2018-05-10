@@ -2,7 +2,46 @@
 # Change Log for krail-config-api
 
 
-# [0.11.1.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-05-01)
+# [0.12.0.0](https://github.com/davidsowerby/krail-config-api/tree/) (2018-05-10)
+
+## Summary
+
+- Removed old test - no longer relevant.  Disable unit tests as there none for this API
+- A complete rewrite using v2 of Apache Commons Configuration
+
+
+## Issues closed
+
+### Fixes
+- [3](https://github.com/KrailOrg/krail-config-api/issues/3) InheritingConfiguration incorrect response to getSection
+- [5](https://github.com/KrailOrg/krail-config-api/issues/5) Is not Serializable
+ 
+
+### Tasks
+- [2](https://github.com/KrailOrg/krail-config-api/issues/2) compile 'org.apache.commons:commons-configuration2:2.1.1'
+- [4](https://github.com/KrailOrg/krail-config-api/issues/4) Redesign this solution
+ 
+
+
+## Detail
+
+Removed old test - no longer relevant.  Disable unit tests as there none for this API
+
+
+---
+
+A complete rewrite using v2 of Apache Commons Configuration
+
+Fix [2](https://github.com/KrailOrg/krail-config-api/issues/2) Implementation uses v2+, specifically CombinedConfiguration
+Fix [3](https://github.com/KrailOrg/krail-config-api/issues/3) InheritingConfiguration has been replaced by use of CombinedConfiguration
+Fix [4](https://github.com/KrailOrg/krail-config-api/issues/4) Redesigned using CombinedConfiguration and "load on demand"
+Fix [5](https://github.com/KrailOrg/krail-config-api/issues/5) DefaultApplicationConfiguration is made Serializable by loading from source on demand
+
+
+---
+---
+
+# [0.11.1.0](https://github.com/davidsowerby/krail-config-api/tree/0.11.1.0) (2018-05-01)
 
 ## Summary
 
@@ -185,30 +224,6 @@ Updated dependencies
 ## Detail
 
 Updated service-api
-
-
----
----
-
-# [0.10.0.0.d822acd](https://github.com/davidsowerby/krail-config-api/tree/0.10.0.0.d822acd) (2017-08-22)
-
-## Summary
-
-- PathLocator added
-- Enable change log
-
-
-## Issues closed
-   None
-
-## Detail
-
-PathLocator added
-
-
----
-
-Enable change log
 
 
 ---
